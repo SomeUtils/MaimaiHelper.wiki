@@ -1,1 +1,1 @@
-*AD: Github 关注 [Cdm2883](https://github.com/Cdm2883) ；BiliBili 关注 [Cdm2883](https://space.bilibili.com/481934252) 🥺🥺🥺*
+*Github 关注 [Cdm2883](https://github.com/Cdm2883) ；BiliBili 关注 [Cdm2883](https://space.bilibili.com/481934252) 🥺🥺*
